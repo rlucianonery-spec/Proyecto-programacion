@@ -4,7 +4,6 @@ import limpieza
 import stopwords
 import sentimiento
 import reporte
-
 def main():
     texto = lector.leer_archivo(lector.seleccionar_archivo())
     limpio = limpieza.limpiar_texto(texto)
